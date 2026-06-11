@@ -1,0 +1,9 @@
+# Ignore the virtual environment
+myenv/
+
+# Ignore log files anywhere in the project
+*.log
+
+# Ignore Python cache files
+**/__pycache__/
+**/*.pyc
